@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Andrew — IT Consultant and SaaS Builder. Power rising.">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="60%" r="75%">
+      <stop offset="0" stop-color="#1b1430"/>
+      <stop offset="0.55" stop-color="#0d0f1f"/>
+      <stop offset="1" stop-color="#05060d"/>
+    </radialGradient>
+    <radialGradient id="aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff3b0" stop-opacity="0.95"/>
+      <stop offset="0.35" stop-color="#ffb21a" stop-opacity="0.7"/>
+      <stop offset="0.7" stop-color="#ff6a00" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#ff6a00" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb" cx="40%" cy="35%" r="60%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.3" stop-color="#9be7ff"/>
+      <stop offset="1" stop-color="#1e88ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff6c2"/>
+      <stop offset="0.5" stop-color="#ffc533"/>
+      <stop offset="1" stop-color="#ff6a00"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .speed{stroke:#ffd77a;stroke-width:2;stroke-linecap:round;opacity:0;animation:zip 1.6s linear infinite}
+      @keyframes zip{0%{opacity:0;transform:translateX(0)}20%{opacity:.7}100%{opacity:0;transform:translateX(-260px)}}
+      .aura{transform-origin:600px 210px;animation:pulse 1.8s ease-in-out infinite}
+      @keyframes pulse{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.12);opacity:1}}
+      .ring{fill:none;stroke:#ffb21a;stroke-width:2;transform-origin:600px 210px;animation:ring 2.4s ease-out infinite}
+      @keyframes ring{0%{transform:scale(.4);opacity:.9}100%{transform:scale(2.2);opacity:0}}
+      .orb{animation:float 3s ease-in-out infinite}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+      .spark{fill:#fff3b0;animation:rise 2.2s linear infinite;opacity:0}
+      @keyframes rise{0%{opacity:0;transform:translateY(0)}15%{opacity:1}100%{opacity:0;transform:translateY(-170px)}}
+      .bolt{stroke:#7fdcff;stroke-width:2.5;fill:none;opacity:0;animation:flash 3.2s steps(1) infinite}
+      @keyframes flash{0%,88%{opacity:0}89%{opacity:1}92%{opacity:0}95%{opacity:.9}97%,100%{opacity:0}}
+      .t{font-family:'Segoe UI Black','Arial Black',Impact,sans-serif;font-weight:900}
+      .m{font-family:'JetBrains Mono',Consolas,'Courier New',monospace}
+      .bar{animation:charge 1.2s ease-in-out infinite}
+      @keyframes charge{50%{opacity:.55}}
+      .blink{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="400" rx="22" fill="url(#bg)"/>
+
+  <!-- speed lines -->
+  <g>
+    <line class="speed" x1="1180" y1="60"  x2="1060" y2="60"  style="animation-delay:0s"/>
+    <line class="speed" x1="1190" y1="110" x2="1020" y2="110" style="animation-delay:.4s"/>
+    <line class="speed" x1="1170" y1="300" x2="1050" y2="300" style="animation-delay:.8s"/>
+    <line class="speed" x1="1195" y1="350" x2="1000" y2="350" style="animation-delay:1.2s"/>
+    <line class="speed" x1="300"  y1="40"  x2="170"  y2="40"  style="animation-delay:.2s"/>
+    <line class="speed" x1="320"  y1="370" x2="160"  y2="370" style="animation-delay:1s"/>
+  </g>
+
+  <!-- aura burst -->
+  <circle class="ring" cx="600" cy="210" r="90"/>
+  <circle class="ring" cx="600" cy="210" r="90" style="animation-delay:1.2s"/>
+  <ellipse class="aura" cx="600" cy="210" rx="430" ry="150" fill="url(#aura)" opacity=".85"/>
+
+  <!-- lightning flickers -->
+  <polyline class="bolt" points="250,90 285,130 268,140 310,190"/>
+  <polyline class="bolt" points="950,280 915,245 935,235 890,190" style="animation-delay:1.4s"/>
+
+  <!-- rising sparks -->
+  <g>
+    <circle class="spark" cx="420" cy="300" r="3"/>
+    <circle class="spark" cx="520" cy="320" r="2.5" style="animation-delay:.5s"/>
+    <circle class="spark" cx="680" cy="310" r="3"   style="animation-delay:1s"/>
+    <circle class="spark" cx="790" cy="300" r="2"   style="animation-delay:1.5s"/>
+    <circle class="spark" cx="600" cy="330" r="2.5" style="animation-delay:.8s"/>
+  </g>
+
+  <!-- energy orbs -->
+  <g class="orb"><circle cx="135" cy="200" r="46" fill="url(#orb)" filter="url(#glow)"/></g>
+  <g class="orb" style="animation-delay:1.5s"><circle cx="1065" cy="200" r="46" fill="url(#orb)" filter="url(#glow)"/></g>
+
+  <!-- title -->
+  <text class="m" x="600" y="118" text-anchor="middle" fill="#7fdcff" font-size="18" letter-spacing="8">AJMARTY92 · ENERGY SIGNATURE DETECTED</text>
+  <text class="t" x="600" y="215" text-anchor="middle" font-size="104" fill="#3a1200" opacity=".6" transform="translate(5 6)">ANDREW</text>
+  <text class="t" x="600" y="215" text-anchor="middle" font-size="104" fill="url(#title)" stroke="#2a0d00" stroke-width="3" letter-spacing="6" filter="url(#glow)">ANDREW</text>
+  <text class="t" x="600" y="262" text-anchor="middle" font-size="26" fill="#ffffff" letter-spacing="5">IT CONSULTANT · SAAS BUILDER · APP MAKER</text>
+
+  <!-- charge meter -->
+  <g transform="translate(0 0)">
+    <text class="m" x="430" y="316" fill="#ffd77a" font-size="14" letter-spacing="2">POWER</text>
+    <rect x="430" y="324" width="340" height="14" rx="7" fill="#1a1426" stroke="#ff8a1a" stroke-width="1.5"/>
+    <rect class="bar" x="430" y="324" width="340" height="14" rx="7" fill="#ffb21a"/>
+    <text class="m" x="770" y="316" text-anchor="end" fill="#ffffff" font-size="14">15+ YRS<tspan class="blink" fill="#ff8a1a"> ▲</tspan></text>
+  </g>
+</svg>
